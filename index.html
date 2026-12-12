@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Huerto Vecinal | Jornadas Botánicas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER CONSISTENTE -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" id="logo-home" title="Volver al inicio">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+          </svg>
+        </div>
+        <span class="brand-name">Huerto Vecinal</span>
+      </a>
+
+      <nav class="header-actions" aria-label="Navegación principal">
+        <button type="button" class="nav-link" data-modal="modal-info">Información</button>
+        <button type="button" class="nav-link" data-modal="modal-ayuda">Ayuda</button>
+
+        <form class="search-box" id="search-form" role="search">
+          <button type="submit" class="search-btn" aria-label="Buscar">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Procesos y Plantas..."
+            aria-label="Procesos y Plantas..."
+          />
+        </form>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="main-content">
+
+    <!-- ==================== PÁGINA 1: INICIO ==================== -->
+    <section id="view-inicio" class="page-view active" aria-labelledby="hero-title">
+      <div class="container">
+        <!-- Primera parte: Hero -->
+        <div class="hero-grid">
+          <div class="hero-left">
+            <span class="badge-tag">Comunidad Botánica Urbana</span>
+            <h1 id="hero-title">Descubre tu próxima jornada botánica</h1>
+            <p class="hero-desc">
+              Participa en el cuidado colaborativo de especies nativas, compostaje comunitario y siembra estacional junto a tus vecinos.
+            </p>
+            <div class="hero-cta">
+              <button type="button" class="btn btn-primary btn-lg" data-nav="horarios">
+                Horarios
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <figure class="plant-showcase">
+              <div class="plant-illustration" role="img" aria-label="Ilustración botánica de Lavanda y Salvia comunitaria">
+                <svg viewBox="0 0 420 290" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="420" height="290" fill="#E2E8F0"/>
+                  <circle cx="320" cy="70" r="38" fill="#DBEAFE"/>
+                  <path d="M0 230 Q140 205 260 225 T420 215 L420 290 L0 290 Z" fill="#CBD5E1"/>
+                  <path d="M0 250 Q180 235 420 255 L420 290 L0 290 Z" fill="#334155"/>
+                  <!-- Maceta -->
+                  <polygon points="165,195 255,195 243,255 177,255" fill="#1E293B"/>
+                  <rect x="158" y="183" width="104" height="14" rx="4" fill="#2563EB"/>
+                  <!-- Tallos y hojas -->
+                  <path d="M210 183 C210 140 195 105 180 68" stroke="#1E293B" stroke-width="4" fill="none" stroke-linecap="round"/>
+                  <path d="M210 183 C212 135 225 98 242 62" stroke="#1E293B" stroke-width="4" fill="none" stroke-linecap="round"/>
+                  <path d="M210 183 L210 52" stroke="#1E293B" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+                  <ellipse cx="174" cy="135" rx="22" ry="10" transform="rotate(-28 174 135)" fill="#334155"/>
+                  <ellipse cx="246" cy="130" rx="22" ry="10" transform="rotate(28 246 130)" fill="#334155"/>
+                  <ellipse cx="166" cy="100" rx="20" ry="9" transform="rotate(-35 166 100)" fill="#475569"/>
+                  <ellipse cx="254" cy="95" rx="20" ry="9" transform="rotate(35 254 95)" fill="#475569"/>
+                  <!-- Flores Cobalt Azure -->
+                  <circle cx="210" cy="48" r="11" fill="#2563EB"/>
+                  <circle cx="198" cy="60" r="8" fill="#3B82F6"/>
+                  <circle cx="222" cy="60" r="8" fill="#3B82F6"/>
+                  <circle cx="178" cy="66" r="9" fill="#2563EB"/>
+                  <circle cx="244" cy="60" r="9" fill="#2563EB"/>
+                </svg>
+              </div>
+              <figcaption class="plant-caption">
+                <button type="button" class="link-action" data-modal="modal-planta">
+                  Descubre más de esta planta &rarr;
+                </button>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Segunda parte: Descubre funcionalidades -->
+        <section class="features-section" aria-labelledby="features-heading">
+          <h2 id="features-heading" class="section-subtitle">Descubre funcionalidades</h2>
+
+          <div class="features-grid">
+            <!-- Izquierda: Resultados de jornadas -->
+            <article class="feature-card" data-nav="resultados" tabindex="0" role="button">
+              <h3>Resultados de jornadas</h3>
+              <div class="feature-img-box" aria-hidden="true">
+                <svg viewBox="0 0 240 140" width="100%" height="100%">
+                  <rect width="240" height="140" fill="#E2E8F0"/>
+                  <rect x="42" y="75" width="26" height="45" rx="4" fill="#475569"/>
+                  <rect x="84" y="52" width="26" height="68" rx="4" fill="#334155"/>
+                  <rect x="126" y="34" width="26" height="86" rx="4" fill="#2563EB"/>
+                  <rect x="168" y="22" width="26" height="98" rx="4" fill="#1E293B"/>
+                </svg>
+              </div>
+              <p>Consulta métricas de cosecha, horas trabajadas e inventario del huerto.</p>
+            </article>
+
+            <!-- Medio: Procesos botánicos -->
+            <article class="feature-card" data-modal="modal-procesos" tabindex="0" role="button">
+              <h3>Procesos botánicos</h3>
+              <div class="feature-img-box" aria-hidden="true">
+                <svg viewBox="0 0 240 140" width="100%" height="140">
+                  <rect width="240" height="140" fill="#E2E8F0"/>
+                  <circle cx="65" cy="70" r="24" fill="#1E293B"/>
+                  <circle cx="120" cy="70" r="24" fill="#2563EB"/>
+                  <circle cx="175" cy="70" r="24" fill="#334155"/>
+                  <path d="M89 70 L96 70 M144 70 L151 70" stroke="#1E293B" stroke-width="3"/>
+                </svg>
+              </div>
+              <p>Guías paso a paso de germinación, compostaje y control biológico.</p>
+            </article>
+
+            <!-- Derecha: Cuidar planta -->
+            <article class="feature-card" data-modal="modal-cuidar" tabindex="0" role="button">
+              <h3>Cuidar planta</h3>
+              <div class="feature-img-box" aria-hidden="true">
+                <svg viewBox="0 0 240 140" width="100%" height="140">
+                  <rect width="240" height="140" fill="#E2E8F0"/>
+                  <path d="M120 112 L120 62" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+                  <ellipse cx="100" cy="76" rx="20" ry="10" transform="rotate(-25 100 76)" fill="#334155"/>
+                  <ellipse cx="140" cy="68" rx="20" ry="10" transform="rotate(25 140 68)" fill="#334155"/>
+                  <path d="M120 26 C120 26 106 42 106 50 A14 14 0 0 0 134 50 C134 42 120 26 120 26 Z" fill="#2563EB"/>
+                </svg>
+              </div>
+              <p>Calendario de riego, exposición solar y diagnóstico rápido de hojas.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ==================== PÁGINA 2: HORARIOS ==================== -->
+    <section id="view-horarios" class="page-view" aria-labelledby="horarios-title">
+      <div class="container">
+        <div class="page-top-bar">
+          <div>
+            <span class="badge-tag">Planificación Comunitaria</span>
+            <h1 id="horarios-title">Gestión de Horarios</h1>
+          </div>
+          <button type="button" class="btn btn-secondary" data-nav="inicio">
+            &larr; Volver al inicio
+          </button>
+        </div>
+
+        <!-- Bloque 1: Horarios disponibles -->
+        <div class="schedule-block">
+          <div class="block-header">
+            <h2>Horarios disponibles</h2>
+            <span class="block-hint">Selecciona "Ver detalle" o "Registrarse" dentro de cada bloque horario</span>
+          </div>
+
+          <div class="table-responsive">
+            <table class="schedule-table" id="tabla-disponibles">
+              <thead>
+                <tr>
+                  <th class="hour-col">Hora</th>
+                  <th>Lunes 14</th>
+                  <th>Miércoles 16</th>
+                  <th>Viernes 18</th>
+                  <th>Sábado 19</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-disponibles">
+                <!-- Generado dinámicamente por app.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Bloque 2: Mis horarios -->
+        <div class="schedule-block">
+          <div class="block-header">
+            <h2>Mis horarios</h2>
+            <span class="block-hint" id="mis-horarios-count">2 jornadas registradas</span>
+          </div>
+
+          <div class="table-responsive">
+            <table class="schedule-table" id="tabla-mis-horarios">
+              <thead>
+                <tr>
+                  <th class="hour-col">Hora</th>
+                  <th>Lunes 14</th>
+                  <th>Miércoles 16</th>
+                  <th>Viernes 18</th>
+                  <th>Sábado 19</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-mis-horarios">
+                <!-- Generado dinámicamente por app.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="bottom-nav-row">
+          <button type="button" class="btn btn-secondary" data-nav="inicio">
+            &larr; Volver al inicio
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PÁGINA 3: RESULTADOS ==================== -->
+    <section id="view-resultados" class="page-view" aria-labelledby="resultados-title">
+      <div class="container">
+        <!-- Primer botón que aparece en la página: Narración por voz -->
+        <div class="voice-top-bar">
+          <button type="button" class="btn btn-primary btn-voice" id="btn-narrar-datos">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+            </svg>
+            <span id="narrar-btn-label">Narración por voz</span>
+          </button>
+          <span class="voice-status" id="voice-status-text">Listo para leer los resultados en voz alta</span>
+        </div>
+
+        <h1 id="resultados-title" class="results-heading">Resultados y Análisis del Huerto</h1>
+
+        <!-- Bloque central: Izquierda resultados, Derecha gráfica -->
+        <div class="results-grid">
+          <!-- Izquierda: Datos -->
+          <div class="results-data-panel">
+            <div class="metrics-list" id="metrics-list">
+              <div class="metric-item">
+                <span class="metric-label">Jornadas exitosas</span>
+                <strong class="metric-value">28 jornadas</strong>
+              </div>
+              <div class="metric-item">
+                <span class="metric-label">Horas trabajadas</span>
+                <strong class="metric-value">94.5 horas</strong>
+              </div>
+              <div class="metric-item">
+                <span class="metric-label">Jornadas asistidas</span>
+                <strong class="metric-value">16 asistencias</strong>
+              </div>
+              <div class="metric-item">
+                <span class="metric-label">Estado de inventario</span>
+                <strong class="metric-value status-ok">Óptimo (88% abastecido)</strong>
+              </div>
+              <div class="metric-item">
+                <span class="metric-label">Jornadas pendientes</span>
+                <strong class="metric-value">4 programadas</strong>
+              </div>
+              <div class="metric-item metric-detail-box">
+                <span class="metric-label">Detalle</span>
+                <p class="metric-detail-text">
+                  Cosecha acumulada de 42 kg de hortalizas, 3 bancales de aromáticas renovados y sistema de riego por goteo calibrado al 100%.
+                </p>
+              </div>
+            </div>
+
+            <!-- Contenido adicional desplegable con "Ver más" -->
+            <div class="extra-results hidden" id="extra-results-box">
+              <h3>Desglose extendido por sector</h3>
+              <ul class="extra-list">
+                <li><strong>Bancal Norte (Aromáticas):</strong> 14 jornadas — Supervivencia del 96%.</li>
+                <li><strong>Bancal Sur (Hortalizas):</strong> 10 jornadas — 29 kg recolectados.</li>
+                <li><strong>Zona de Compostaje:</strong> 4 jornadas — 180 kg de abono maduro disponible.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Derecha: Gráfica simulada -->
+          <aside class="results-chart-panel" aria-label="Gráfica de rendimiento del huerto">
+            <h2>Rendimiento Mensual (%)</h2>
+            <p class="chart-subtitle">Comparativa de cumplimiento e inventario por área</p>
+
+            <div class="chart-container">
+              <div class="bar-group">
+                <div class="bar-track">
+                  <div class="bar-fill" style="height: 92%;" data-value="92%"></div>
+                </div>
+                <span class="bar-label">Exitosas</span>
+              </div>
+              <div class="bar-group">
+                <div class="bar-track">
+                  <div class="bar-fill" style="height: 78%;" data-value="78%"></div>
+                </div>
+                <span class="bar-label">Horas</span>
+              </div>
+              <div class="bar-group">
+                <div class="bar-track">
+                  <div class="bar-fill" style="height: 84%;" data-value="84%"></div>
+                </div>
+                <span class="bar-label">Asistencia</span>
+              </div>
+              <div class="bar-group">
+                <div class="bar-track">
+                  <div class="bar-fill accent-bar" style="height: 88%;" data-value="88%"></div>
+                </div>
+                <span class="bar-label">Inventario</span>
+              </div>
+              <div class="bar-group">
+                <div class="bar-track">
+                  <div class="bar-fill muted-bar" style="height: 35%;" data-value="35%"></div>
+                </div>
+                <span class="bar-label">Pendientes</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Fila inferior: Izquierda "Narra tu solicitud", Derecha "Volver al inicio" -->
+        <div class="results-actions-row">
+          <div class="voice-request-box">
+            <button type="button" class="btn btn-primary" id="btn-narrar-solicitud">
+              Narra tu solicitud
+            </button>
+            <span class="mic-feedback" id="mic-feedback" aria-live="polite">
+              Haz clic para dictar qué datos deseas consultar.
+            </span>
+          </div>
+
+          <button type="button" class="btn btn-secondary" data-nav="inicio">
+            &larr; Volver al inicio
+          </button>
+        </div>
+
+        <!-- Debajo de todo eso: Botón "Ver más" -->
+        <div class="ver-mas-row">
+          <button type="button" class="btn btn-outline-slate" id="btn-ver-mas">
+            Ver más
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER CONSISTENTE -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>Contáctanos</h3>
+        <ul class="footer-list">
+          <li><strong>Facebook:</strong> /HuertoVecinalOficial</li>
+          <li><strong>Instagram:</strong> @huertovecinal.botanica</li>
+          <li><strong>Teléfono:</strong> +51 987 654 321</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Análisis</h3>
+        <p>Revisa métricas de impacto, horas comunitarias e inventario.</p>
+        <button type="button" class="footer-link-btn" data-nav="resultados">
+          Ir a Resultados &rarr;
+        </button>
+      </div>
+
+      <div class="footer-col">
+        <h3>Horarios</h3>
+        <p>Consulta las próximas jornadas y administra tus turnos.</p>
+        <button type="button" class="footer-link-btn" data-nav="horarios">
+          Ir a Horarios &rarr;
+        </button>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <span>&copy; 2026 Huerto Vecinal — Red Comunitaria de Jardinería Urbana</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL REUTILIZABLE -->
+  <div class="modal-backdrop hidden" id="app-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-title">Detalle</h3>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Cerrar ventana">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer">
+        <button type="button" class="btn btn-primary" id="modal-ok-btn">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
